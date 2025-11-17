@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css"
+        integrity="sha512-OQDNdI5rpnZ0BRhhJc+btbbtnxaj+LdQFeh0V9/igiEPDiWE2fG+ZsXl0JEH+bjXKPJ3zcXqNyP4/F/NegVdZg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://kit.fontawesome.com/86c69c1c6c.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        box-sizing: border-box;
+    }
+
+    .a {
+        color: black;
+        font-size: xx-large;
+        text-decoration: none;
+    }
+
+    .backbtn {
+        padding: 0.7rem;
+        background-color: white;
+        border: 1px solid white;
+        cursor: pointer;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+        border-bottom-right-radius: 25px;
+    }
+
+    .top {
+        display: flex;
+    }
+
+    .websitename {
+        display: flex;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+        align-items: center;
+        padding: 0.6rem;
+        border-bottom-right-radius: 25px;
+        border-bottom-left-radius: 25px;
+        margin-left: 32vw;
+    }
+
+    .logo {
+        height: 8vh;
+    }
+
+    .name {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: xx-large;
+        font-weight: bold;
+        margin-left: 1vw;
+    }
+
+    .searchbox {
+        /* border: 1px solid black; */
+        margin-top: 7vh;
+        margin-left: 5vw;
+    }
+
+    .inputBox {
+        padding: 0.6rem;
+        font-size: larger;
+        width: 25vw;
+        border-radius: 10px;
+        border: 1px solid grey;
+
+    }
+
+    .btn {
+        padding: 0.6rem 1rem;
+        font-size: larger;
+        color: white;
+        background-color: #3486E5;
+        border: 1px solid #3486E5;
+        font-weight: bold;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    ul {
+        border-bottom: 1px solid grey;
+        border-left: 1px solid grey;
+        border-right: 1px solid grey;
+        margin-top: 0.5vh;
+        border-radius: 10px;
+        width: 25vw;
+        max-height: 40.5vh;
+        /* height: 40.5vh; */
+    }
+
+    li {
+        padding: 0.6rem;
+        font-size: larger;
+        font-family: Arial, Helvetica, sans-serif;
+        border-top: 1px solid grey;
+        cursor: pointer;
+    }
+
+    li:hover {
+        background-color: rgb(244, 237, 237);
+    }
+
+    .down {
+        display: flex;
+    }
+
+    .card-div {
+        /* border: 1px solid black; */
+        margin-top: 7vh;
+        margin-left: 8vw;
+        width: 53vw;
+        height: 77vh;
+        padding-left: 3vw;
+        border-left: 4px solid #E3E6E8;
+    }
+
+    .text1 {
+        color: hsl(47, 98%, 50%);
+        font-family: 'Comforter Brush', cursive;
+        font-size: 35px;
+        text-align: center;
+        margin-bottom: 4vh;
+    }
+
+    .popularimg1 {
+        width: 22vw;
+        height: 30vh;
+        border-radius: 20px;
+    }
+
+    .popularimage1 {
+        /* border: 1px solid black; */
+        margin-top: 2vh;
+        margin-left: 2vw;
+        border-radius: 20px;
+        width: 22vw;
+        padding: 0;
+        overflow: hidden;
+        cursor: pointer;
+        /* height: 30.6vh; */
+    }
+
+    .images {
+        display: flex;
+    }
+
+    .country {
+        position: absolute;
+        color: hsl(47, 98%, 50%);
+        font-family: 'Comforter Brush', cursive;
+        font-size: 50px;
+
+    }
+
+    .one {
+        top: 50vh;
+        right: 31vw;
+    }
+
+    .two {
+        top: 50vh;
+        right: 7vw;
+    }
+
+    .three {
+        top: 81vh;
+        right: 31vw;
+    }
+
+    .four {
+        top: 81vh;
+        right: 7vw;
+    }
+
+    .visit {
+        /* border-radius: 50%; */
+        height: 40vh;
+        width: 20vw;
+    }
+
+    .redtext {
+        color: red;
+        font-size: 40px;
+        font-family: Arial, Helvetica, sans-serif;
+        position: absolute;
+        left: 6.3vw;
+        top: 50vh;
+    }
+
+    .redtext1 {
+        color: red;
+        font-size: 40px;
+        margin-left: 0.5vw;
+        font-family: Arial, Helvetica, sans-serif;
+        position: absolute;
+        top: 57vh;
+
+    }
+    .greentext{
+        color: #36A420;
+        font-size: 40px;
+        font-family: Arial, Helvetica, sans-serif;
+        position: absolute;
+        top: 50vh;
+        left: 6.5vw;
+    }
+    .greytext{
+        color: #777777;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 25px;
+        position: absolute;
+        top: 57.5vh;
+        left: 6.4vw;
+    }
+    .bluetext{
+        color: #3486E5;
+        font-size: 28px;
+        font-family: Arial, Helvetica, sans-serif;
+        position: absolute;
+        top: 57.2vh;
+        left: 29vw;
+        cursor: pointer;
+        /* text-decoration: wavy; */
+    }
+    .bluetext:hover{
+        text-decoration: underline;
+    }
+    .yesbtn{
+        padding: 0.5rem 1rem;
+        position: absolute;
+        top: 65vh;
+        left: 6.5vw;
+        font-size: x-large;
+        cursor: pointer;
+        border: 3px solid #181F1B;
+        background-color: #202320;
+        border-radius: 8px;
+        font-weight: 1000;
+        color: #1DA60A;
+        /* visibility: hidden; */
+    }
+    .yesbtn:hover{
+        border: 3px solid green;
+        background-color: #1DA60A;
+        color: white;
+    }
+    .nobtn{
+        padding: 0.5rem 1rem;
+        position: absolute;
+        top: 65vh;
+        left: 12.5vw;
+        cursor: pointer;
+        font-size: x-large;
+        font-weight: 1000;
+        border-radius: 8px;
+        border: 3px solid #181F1B;
+        background-color: #202320;
+        color: #FA1600;
+        /* visibility: hidden; */
+    }
+    .nobtn:hover{
+        color: white;
+        border: 3px solid rgb(159, 1, 1);
+        background-color: #FA1600;
+    }
+    .photo1{
+        height: 35vh;
+        border-radius: 20px;
+        border: 10px solid rgb(209, 209, 209);
+        position: absolute;
+        top: 40vh;
+        left: 3.5vw;
+    }
+    .photo2{
+        height: 35vh;
+        border-radius: 20px;
+        border: 10px solid rgb(209, 209, 209);
+        position: absolute;
+        top: 40vh;
+        left: 21.5vw;
+    }
+    .travelwith{
+        position: absolute;
+        font-family: 'Comforter Brush', cursive;
+        top: 27vh;
+        left: 12vw;
+        font-size: xx-large;
+        color: hsl(47, 98%, 50%);
+    }
+    .a0{
+        color: #1DA60A;
+        text-decoration: none;
+    }
+
+    .yesbtn:hover .a0{
+        color: white;
+    }
+</style>
+
+<body>
+    <div class="top">
+        <div class="backbutton">
+            <button class="backbtn"><a class="a" href="index.html"><i class="ri-arrow-left-line backicon"></i>
+                    Back</a></button>
+        </div>
+        <div class="websitename">
+            <img src="images.png" alt="" class="logo">
+            <p class="name">GlobeHub</p>
+        </div>
+    </div>
+    <div class="down">
+        <div class="searchbox">
+            <div class="up">
+                <input type="text" class="inputBox" placeholder="Type your country to visit">
+                <button class="btn">Enter</button>
+            </div>
+            <div class="resultsBox">
+
+            </div>
+            <div class="question">
+                <p class="travelwith">Travel with us</p>
+
+                <img class="photo1" src="DALL·E 2025-02-05 15.53.43 - A scenic view of a traveler standing on a mountain peak at sunrise, overlooking a breathtaking valley with a winding river and a .webp" alt="">
+
+                <img class="photo2" src="DALL·E 2025-02-05 16.15.25 - A traveler walking along a scenic coastal road at sunset, with the ocean on one side and towering cliffs on the other. The travel.webp" alt="">
+            </div>
+        </div>
+        <div class="card-div">
+            <p class="text1">Most visited countries</p>
+            <div class="images">
+                <div class="popularimage1">
+                    <img src="download (4).jfif" alt="" class="popularimg1">
+                    <p class="country one">Nepal</p>
+                </div>
+                <div class="popularimage1">
+                    <img src="download (5).jfif" alt="" class="popularimg1">
+                    <p class="country two">Spain</p>
+                </div>
+            </div>
+            <div class="images">
+                <div class="popularimage1">
+                    <img src="download (6).jfif" alt="" class="popularimg1">
+                    <p class="country three">Italy</p>
+                </div>
+                <div class="popularimage1">
+                    <img src="download (7).jfif" alt="" class="popularimg1">
+                    <p class="country four">Germany</p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index1.js"></script>
+</body>
+
+</html>

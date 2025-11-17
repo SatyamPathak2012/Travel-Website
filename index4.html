@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css"
+        integrity="sha512-OQDNdI5rpnZ0BRhhJc+btbbtnxaj+LdQFeh0V9/igiEPDiWE2fG+ZsXl0JEH+bjXKPJ3zcXqNyP4/F/NegVdZg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://kit.fontawesome.com/86c69c1c6c.js" crossorigin="anonymous"></script>
+</head>
+<style>
+       * {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        box-sizing: border-box;
+    }
+
+    .a {
+        color: black;
+        font-size: xx-large;
+        text-decoration: none;
+    }
+
+    .backbtn {
+        padding: 0.7rem;
+        background-color: white;
+        border: 1px solid white;
+        cursor: pointer;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+        border-bottom-right-radius: 25px;
+    }
+
+    .top {
+        display: flex;
+    }
+
+    .websitename {
+        display: flex;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+        align-items: center;
+        padding: 0.6rem;
+        border-bottom-right-radius: 25px;
+        border-bottom-left-radius: 25px;
+        margin-left: 32vw;
+    }
+
+    .logo {
+        height: 8vh;
+    }
+    .name1 {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: xx-large;
+        font-weight: bold;
+        margin-left: 1vw;
+        /* color: hsl(47, 98%, 50%); */
+    }
+    .name, .phone, .gmail, .nation, .destination, .dates, .number, .children, .mode{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 30px;
+        margin-left: 1vw;
+        margin-top: 0.5vh;
+        /* font-weight: bolder; */
+    }
+    span{
+        font-weight: bolder;
+    }
+    .ticket{
+        border: 1px solid #F2F4F5;
+        background-color: #F2F4F5;
+        border-radius: 20px;
+        padding: 1rem;
+        box-shadow: 1px 1px 2px 2px rgb(207, 206, 206);
+        margin: 3rem;
+        height: 70vh;
+    }
+    .photo{
+        border-radius: 20px;
+        position: absolute;
+        /* bottom: 5vh; */
+        top: 20vh;
+        left: 78vw;
+    }
+    .two{
+        margin-top: 2.5vh;
+    }
+    .two, .one{
+        border-radius: 20px;
+        border: 5px solid white;
+        width: 40vw;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    }
+    .changesbtn, .paymentbtn, .schedulebtn{
+        padding: 1rem 2rem;
+        font-size: 25px;
+        border-radius: 10px;
+        background-color: #0866FF;
+        border: 1px solid #0866FF;
+        color: white;
+        font-weight: bolder;
+        position: absolute;
+        cursor: pointer;
+    }
+    .changesbtn{
+        top: 45vh;
+        left: 79vw;
+    }
+    .paymentbtn{
+        top: 55vh;
+        left: 81vw;
+    }
+    .schedulebtn{
+        left: 78vw;
+        top: 65vh;
+    }
+    .endbtn{
+        color: white;
+        border: 1px solid #0866FF;
+        background-color: #0866FF;
+        font-size: 25px;
+        padding: 1rem 2rem;
+        font-weight: bolder;
+        border-radius: 10px;
+        cursor: pointer;
+        text-decoration: none;
+        /* margin-bottom: 2vh; */
+        position: absolute;
+        bottom: 3vh;
+        right: 2vw;
+    }
+</style>
+<body>
+    <div class="top">
+        <div class="backbutton">
+            <button class="backbtn"><a class="a" href="index3.html"><i class="ri-arrow-left-line backicon"></i>
+                    Back</a></button>
+        </div>
+        <div class="websitename">
+            <img src="images.png" alt="" class="logo">
+            <p class="name1">GlobeHub</p>
+        </div>
+    </div>
+
+    <div class="ticket">
+        <div class="one">
+            <p class="name"></p>
+            <p class="gmail"></p>
+            <p class="phone"></p>
+            <p class="nation"></p> 
+        </div>
+        <div class="two">
+            <p class="destination"></p> 
+            <p class="dates"></p> 
+            <p class="number"></p> 
+            <p class="children"></p> 
+        </div>
+        <div class="two">
+            <p class="mode"><span>Mode of transport :</span> Car</p>
+        </div>
+        <img src="images1.jfif" alt="" class="photo">
+        <button class="changesbtn">Make Changes</button>
+        <button class="paymentbtn">Payment</button>
+        <button class="schedulebtn ">See the schedule</button>
+    </div>
+    <a class="anchor" href="index.html"><button class="endbtn">Finish Booking</button></a>
+    
+    <script src="index4.js"></script>
+</body>
+</html>

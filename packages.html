@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css"
+        integrity="sha512-OQDNdI5rpnZ0BRhhJc+btbbtnxaj+LdQFeh0V9/igiEPDiWE2fG+ZsXl0JEH+bjXKPJ3zcXqNyP4/F/NegVdZg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://kit.fontawesome.com/86c69c1c6c.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+    }
+
+    .top {
+        /* border: 1px solid black; */
+        /* padding: 1rem; */
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+        border-bottom-right-radius: 40px;
+        display: flex;
+        padding-bottom: 1rem;
+        width: 25vw;
+    }
+
+    .menuicon {
+        font-size: 30px;
+        margin-top: 2vh;
+        margin-left: 1vw;
+        cursor: pointer;
+        border: 1px solid white;
+        height: 4vh;
+        padding: 0.5rem;
+        border-radius: 50%;
+    }
+
+    .menuicon:hover {
+        background-color: #F2F4F5;
+        border: 1px solid #F2F4F5;
+    }
+
+    .logo {
+        height: 8vh;
+        margin-top: 1vh;
+        margin-left: 2.5vw;
+    }
+
+    .title {
+        margin-left: 1vw;
+        font-size: xx-large;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: bold;
+        margin-top: 3vh;
+        overflow: hidden;
+    }
+
+    .slidingMenu {
+        position: fixed;
+        left: 0vw;
+        width: 21vw;
+        border: 1px solid white;
+        padding: 0.1rem;
+        height: 89vh;
+        z-index: 10;
+        top: 12vh;
+        border-radius: 20px;
+        background-color: white;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        display: block;
+    }
+
+    .hides {
+        display: none;
+    }
+
+    .crossicon {
+        font-size: 30px;
+        position: fixed;
+        background-color: #2E2E2E;
+        color: white;
+        padding: 0.7rem;
+        border-radius: 10px;
+        /* border: 3px solid black ; */
+        border: 3px solid white;
+        box-shadow: 2px 2px 0 black,
+            -2px 2px 0 black,
+            2px -2px 0 black,
+            -2px -2px 0 black;
+        cursor: pointer;
+        left: 22vw;
+        top: 13vh;
+    }
+
+    .menutext {
+        font-size: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: black;
+    }
+
+    .menuOne {
+        border: 1px solid white;
+        margin-top: 2vh;
+        padding: 0.9rem;
+        border-radius: 20px;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .menuTwo {
+        border: 1px solid white;
+        /* margin-top: 2vh; */
+        padding: 0.9rem;
+        border-radius: 20px;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .rightarrow {
+        font-size: 30px;
+        color: #848585;
+    }
+
+    .menuOne:hover {
+        border: 1px solid #EAEDED;
+        background-color: #EAEDED;
+    }
+
+    .menuTwo:hover {
+        border: 1px solid #EAEDED;
+        background-color: #EAEDED;
+    }
+
+    .first {
+        border-bottom: 1px solid grey;
+        padding-bottom: 1vh;
+    }
+
+    .a10 {
+        text-decoration: none;
+    }
+
+    .title0 {
+        font-size: 28px;
+        font-weight: bolder;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-top: 2vh;
+        margin-left: 0.5vw;
+    }
+
+    .second {
+        padding: 0.3rem;
+    }
+
+    .downMenuOne {
+        border: 1px solid white;
+        margin-top: 2vh;
+        border-radius: 20px;
+        padding: 0.9rem;
+        cursor: pointer;
+        display: flex;
+    }
+
+    .downMenuTwo {
+        border: 1px solid white;
+        /* margin-top: 2vh; */
+        border-radius: 20px;
+        padding: 0.9rem;
+        cursor: pointer;
+        display: flex;
+    }
+
+    .downMenuOne:hover {
+        border: 1px solid #EAEDED;
+        background-color: #EAEDED;
+    }
+
+    .downMenuTwo:hover {
+        border: 1px solid #EAEDED;
+        background-color: #EAEDED;
+    }
+
+    .flag {
+        height: 4vh;
+        margin-left: 0.5vw;
+        background: none;
+    }
+
+    .book2:hover {
+        background-color: #6ea5ee;
+    }
+
+    .book2 {
+        z-index: 5;
+        padding: 1vh 1vw;
+        background-color: #1877F2;
+        border: 1px solid #1877F2;
+        /* position: relative; */
+        /* left: 7vw; */
+        margin-left: 1.5vw;
+        border-radius: 50px;
+        cursor: pointer;
+        margin-top: 5vh;
+    }
+
+    .a {
+        text-decoration: none;
+        font-size: x-large;
+        color: white;
+    }
+
+    .tours {
+        font-family: 'Comforter Brush', cursive;
+        color: hsl(47, 98%, 50%);
+        font-size: 45px;
+        text-align: center;
+        margin-top: 2vh;
+    }
+    .popular{
+        font-size: 55px;
+        text-align: center;
+        font-weight: bolder;
+        color: rgb(51, 51, 51);
+        margin-top: 1vh;
+    }
+    .img1{
+        height: 35vh;
+        width: 20vw;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+    }
+    .cards{
+        display: flex;
+        margin-top: 5vh;
+        width: 99vw;
+        /* border: 1px solid black; */
+        justify-content: space-around;
+    }
+    .card1{
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+    }
+    .card1:hover{
+        cursor: pointer;
+        transform: translateY(-10px);
+    }
+    .packagename{
+        color: #007BFF;
+        font-size: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bolder;
+    }
+    .content{
+        padding: 0.5rem;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+        width: 19vw;
+    }
+    .description{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        margin-top: 2vh;
+    }
+    .price{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: x-large;
+        color: hsl(47, 98%, 50%);
+        font-weight: bolder;
+        margin-top: 2vh;
+    }
+</style>
+
+<body>
+    <div class="top">
+        <i class="ri-menu-fill menuicon"></i>
+        <img src="images.png" class="logo" alt="">
+        <p class="title">GlobeHub</p>
+    </div>
+    <div class="slidingMenu hides">
+        <i class="ri-close-large-fill crossicon"></i>
+        <div class="first">
+            <a class="a10" href="index.html">
+                <div class="menuOne">
+                    <p class="menutext">Home</p>
+                    <i class="ri-arrow-right-s-line rightarrow"></i>
+                </div>
+            </a>
+            <a class="a10" href="packages.html">
+                <div class="menuTwo">
+                    <p class="menutext">Tours & Packages</p>
+                    <i class="ri-arrow-right-s-line rightarrow"></i>
+                </div>
+            </a>
+            <a class="a10" href="destinations.html">
+                <div class="menuTwo">
+                    <p class="menutext">Your booked destinaitons</p>
+                    <i class="ri-arrow-right-s-line rightarrow"></i>
+                </div>
+            </a>
+        </div>
+        <div class="second">
+            <p class="title0">Help and Settings</p>
+            <div class="downMenuOne">
+                <p class="menutext">Language <i class="ri-global-line"></i> : English</p>
+            </div>
+            <div class="downMenuTwo">
+                <p class="menutext">Country <i class="ri-flag-line"></i> : Nepal </p>
+                <img src="download (1).png" alt="" class="flag">
+            </div>
+            <div class="menuTwo">
+                <p class="menutext">Customer Service</p>
+                <i class="ri-arrow-right-s-line rightarrow"></i>
+            </div>
+            <button class="book2"><a class="a" href="index1.html">Book Your Destination</a></button>
+        </div>
+    </div>
+
+    <div class="main">
+        <p class="tours">Featured tours</p>
+        <p class="popular">Most Popular Tours</p>
+        <div class="cards">
+            <div class="card1">
+                <img src="popular-1.jpg" alt="" class="img1">
+                <div class="content">
+                    <p class="packagename">Rocky Adventure</p>
+                    <p class="description">Explore rugged trails and stunning rock formations. Perfect for thrill-seekers and nature lovers. Unforgettable views await!</p>
+                    <p class="price ">Only 65$</p>
+                </div>
+            </div>
+            <div class="card1">
+                <img src="popular-2.jpg" alt="" class="img1">
+                <div class="content">
+                    <p class="packagename">Beautiful Beach</p>
+                    <p class="description">Relax by lush green shores and crystal-clear waters. Perfect for peace seekers and sun lovers. Paradise awaits!</p>
+                    <p class="price ">Only 45$</p>
+                    
+                </div>
+            </div>
+            <div class="card1">
+                <img src="popular-3.jpg" alt="" class="img1">
+                <div class="content">
+                    <p class="packagename">Awesome sandy beach</p>
+                    <p class="description">Stroll along golden sands and soak in the sun. Perfect for relaxation and fun. Your beach escape awaits!</p>
+                    <p class="price ">Only 50$</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let menuicon1 = document.querySelector(".menuicon");
+        let slidingMenu1 = document.querySelector(".slidingMenu");
+        let crossicon1 = document.querySelector(".crossicon");
+
+        menuicon1.addEventListener("click", () => {
+            slidingMenu1.classList.remove("hides");
+        });
+
+        crossicon1.addEventListener("click", () => {
+            slidingMenu1.classList.add("hides");
+        });
+    </script>
+</body>
+
+</html>
